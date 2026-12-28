@@ -1,4 +1,3 @@
-import { UserCheck } from 'lucide-react'
 import {
   Archive,
   CalendarClock,
@@ -44,7 +43,6 @@ export const SMART_ICONS: Record<SmartListId, LucideIcon> = {
   today: CalendarDays,
   upcoming: CalendarClock,
   starred: Star,
-  mine: UserCheck,
   completed: CircleCheckBig,
   archived: Archive,
   shared: Users,

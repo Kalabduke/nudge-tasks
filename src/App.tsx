@@ -135,7 +135,7 @@ function useIsNarrow() {
 /** Left to right order of the sidebar entries, so a view change can slide the right way. */
 function viewRank(view: View, lists: TaskList[]): number {
   if (view.kind === 'list') return 10 + lists.findIndex((l) => l.id === view.id)
-  return ['inbox', 'today', 'upcoming', 'starred', 'mine', 'shared', 'completed', 'archived'].indexOf(view.id)
+  return ['inbox', 'today', 'upcoming', 'starred', 'shared', 'completed', 'archived'].indexOf(view.id)
 }
 
 export function App() {

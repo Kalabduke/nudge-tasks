@@ -753,8 +753,6 @@ export function inView(task: Task, view: View): boolean {
       return due !== null && daysFromToday(due) >= 0
     case 'starred':
       return task.starred
-    case 'mine':
-      return task.assignees.some((a) => a.toLowerCase() === meName().toLowerCase())
     case 'shared':
       return task.sharedWith.some((a) => a.toLowerCase() === meName().toLowerCase())
     case 'completed':
@@ -854,8 +852,6 @@ export function dropPatch(task: Task, view: View): Partial<Task> | 'complete' | 
       return task.due && daysFromToday(task.due) > 0 ? null : { due: addDays(todayKey(), 1) }
     case 'starred':
       return task.starred ? null : { starred: true }
-    case 'mine':
-      return null
     case 'completed':
       return task.done ? null : 'complete'
     case 'archived':
